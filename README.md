@@ -1,0 +1,2 @@
+# dim
+deploy hostinger dim
